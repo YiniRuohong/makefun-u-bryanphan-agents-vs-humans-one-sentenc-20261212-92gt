@@ -3,7 +3,7 @@ import { dirname, resolve } from "node:path";
 
 // The bounty entry: one sentence on who ships better everyday apps by 2027.
 const ENTRY: string =
-  "Humans still ship the better everyday apps in 2027, because the job is not writing the feature, it is refusing the eleventh one, and an agent has never once said no.";
+  "Agents will ship better everyday apps by 2027, because humans build the app worth screenshotting and agents build the app you open at 7:03 a.m. without thinking, which is the entire job.";
 
 const MIN_LENGTH = 1;
 const MAX_LENGTH = 199;
